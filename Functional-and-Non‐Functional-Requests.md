@@ -1,6 +1,6 @@
-# Functional and non-functional requests
+# Functional and Non-Functional Requests
 
-## Functional requests
+## Functional Requests
 * The system must allow users to log in with user name and password.
 * The system must allow users to register according to their role.
 * The system must allow users to receive notifications of status changes regarding them on their e-mail.
@@ -36,7 +36,7 @@
 * The system must allow the admin to manage all the employees.
 * The system must allow the admin to manage a department.
 
-## Non-functional requests
+## Non-Functional Requests
 * The system shall be responsive on desktop, tablet, and mobile.
 * The system shall be designed to deny access to any user who does not have the required permissions.
 * The system shall be designed to ensure that notifications are delivered successfully to users.
