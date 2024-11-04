@@ -4,4 +4,5 @@
 |0.2|Documentation structure and Description of the project assignment|Vjekoslav Gračaković|27. 10. 2024.|
 |0.3|Group Activity Overview|Vjekoslav Gračaković|28. 10. 2024.|
 |0.4|Added Stakeholder/Actors and Use case forms |Marija Klenkar |30. 10. 2024.|
-|0.5|Use case diagrams | Vjekoslav Gračaković| |
+|0.5|Use case diagrams |  |  |
+|0.6|Sequenece diagrams| ||
