@@ -1,11 +1,11 @@
-# Programsko inženjerstvo ak.god 2024./2025
+# Software Engineering academic year 2024./2025
 
-## Sveučilište u Zagrebu
-## Fakultet elektrotehnike i računarstva
+## University of Zagreb 
+## Faculty of Electrical Engineering and Computing
 
-# Putni nalog
+# Travel request
 
-**Tim: <TG01.2>**
+**Team: <TG01.2>**
 - Polina Rykova - Frontend
 - Marija Klenkar - Frontend/Documentation
 - Patrik Landeka - Frontend/Documentation
@@ -13,8 +13,8 @@
 - Vjekoslav Gračaković - Backend/Documentation
 - Ivo Mujo - Backend
 
-**Ime tima: EventSpot**
+**Team's name: EventSpot**
 
-**Nastavnik: Miljenko Krhen**
+**Lecturer: Miljenko Krhen**
 
 
