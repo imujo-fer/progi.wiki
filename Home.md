@@ -6,6 +6,7 @@
 # Travel request
 
 **Team: <TG01.2>**
+- Adriano Faletar - Backend
 - Polina Rykova - Frontend
 - Marija Klenkar - Frontend/Documentation
 - Patrik Landeka - Frontend/Documentation
