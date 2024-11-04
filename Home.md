@@ -3,7 +3,7 @@
 ## University of Zagreb 
 ## Faculty of Electrical Engineering and Computing
 
-# Travel request
+# Business Trip
 
 **Team: <TG01.2>**
 - Adriano Faletar - Backend
