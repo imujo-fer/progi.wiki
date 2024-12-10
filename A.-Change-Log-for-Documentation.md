@@ -7,4 +7,5 @@
 |0.5|Use case diagrams |Marija Klenkar |04. 11. 2024. |
 |0.6|Description of the system architecture| Patrik Landeka|07. 11. 2024. |
 |0.7|Description of the database and Database Diagram| Vilim Skorić |10. 11. 2024. |
-|0.8| Class Diagrams, "Organization of the application", "Choice explanation of the selected architecture"|  Vjekoslav Gračaković | 14. 11. 2024.|
+|0.8|"Organization of the application", "Choice explanation of the selected architecture"|  Vjekoslav Gračaković | 14. 11. 2024.|
+|0.9|Class Diagrams| Vjekoslav Gračaković| 15. 11. 2024.|
