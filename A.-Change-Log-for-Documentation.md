@@ -9,4 +9,4 @@
 |0.7|Description of the database and Database Diagram| Vilim Skorić |10. 11. 2024. |
 |0.8|Organization of the application|  Vjekoslav Gračaković | 14. 11. 2024.|
 |0.9|Class Diagrams| Vjekoslav Gračaković| 15. 11. 2024.|
-|1.0| Small after review changes| Vjekoslav Gračaković| 10. 12. 2024.|
+|1.0| After review changes| Vjekoslav Gračaković| 10. 12. 2024.|
