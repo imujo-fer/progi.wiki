@@ -6,13 +6,13 @@
 # Business Trip
 
 **Team: <TG01.2>**
-- Adriano Faletar - Backend
+- Adriano Faletar - Backend/Frontend
 - Polina Rykova - Frontend
 - Marija Klenkar - Frontend/Documentation
-- Patrik Landeka - Frontend/Documentation
-- Vilim Skorić - Frontend/Documentation
+- Patrik Landeka - Testing/Documentation
+- Vilim Skorić - Testing/Documentation
 - Vjekoslav Gračaković - Backend/Documentation
-- Ivo Mujo - Backend
+- Ivo Mujo - Backend/Frontent/Deployment
 
 **Team's name: EventSpot**
 
