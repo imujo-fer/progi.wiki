@@ -12,7 +12,7 @@
 - Patrik Landeka - Testing/Documentation
 - Vilim Skorić - Testing/Documentation
 - Vjekoslav Gračaković - Backend/Documentation
-- Ivo Mujo - Backend/Frontent/Deployment
+- Ivo Mujo - Backend/Frontend/Deployment
 
 **Team's name: EventSpot**
 
