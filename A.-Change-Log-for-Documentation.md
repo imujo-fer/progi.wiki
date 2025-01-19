@@ -10,3 +10,5 @@
 |0.8|Organization of the application|  Vjekoslav Gračaković | 14. 11. 2024.|
 |0.9|Class Diagrams| Vjekoslav Gračaković| 15. 11. 2024.|
 |1.0| After review changes| Vjekoslav Gračaković| 10. 12. 2024.|
+|1.1| Technologies and tools used| Marija Klenkar| 19. 1. 2025.|
+|1.2| Conclusion and future work| Marija Klenkar| 19. 1. 2025.|
