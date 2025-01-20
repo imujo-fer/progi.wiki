@@ -1,0 +1,1 @@
+# Description of accessing the application on a public server
