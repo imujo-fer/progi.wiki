@@ -57,11 +57,11 @@
 | Architecture and System Design                 |          |          |          |          |          |     10     |     4     |
 | Database                                       |    6      |          |      15    |          |          |          |    5      |
 | Class Diagram                                  |          |          |          |     13     |          |          |          |
-| State Diagram                                  |          |          |          |          |          |          |          |
-| Activity Diagram                               |          |          |          |          |          |          |          |
+| Statechart                                     |          |          |          |          |          |    5      |          |
+| Activity Diagram                               |          |          |          |          |          |     2     |          |
 | Component Diagram                              |          |          |          |          |          |          |          |
 | Used Technologies and Tools                    |    5      |     2    |     5     |  3        |          |          |          |
-| Testing the Software Solution                  |          |          |          |          |          |          |          |
+| Testing the Software Solution                  |          |          |          |          |          |     15     |          |
 | Deployment Diagram                             |          |          |          |          |          |          |          |
 | Startup Instructions                           |          |          |          |          |          |          |          |
 | Meeting Log                                    |    1      |          |          |     2     |         |          |          |
@@ -71,7 +71,7 @@
 | Creation of the Home Page                      |    20      |     5     |          |   1       |          |          |          |
 | Database Creation                              |    3      |          |    10      |          |          |          |          |
 | Database Connection                            |     3     |          |     5     |          |          |          |          |
-| Presentation Creation                          |          |          |          |          |          |          |          |
+| Presentation Creation                          |          |          |          |          |          |     1      |          |
 | Deployment                          |     20     |          |          |          |          |          |          |
 | Backend development                          |  20        |          |      60    |     25     |          |          |          |
 | Frontend development                          |     20     |     60     |     20     |          |          |          |          |
