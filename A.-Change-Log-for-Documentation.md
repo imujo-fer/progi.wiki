@@ -14,3 +14,5 @@
 |1.2| Conclusion and future work| Marija Klenkar| 19. 1. 2025.|
 |1.3| Component testing| Patrik Landeka| 20. 1. 2025.|
 |1.4| Statechart and activity diagram| Patrik Landeka| 21. 1. 2025.|
+|1.5| Component and layout diagram| Vilim Skorić| 23. 1. 2025.|
+|1.6| System testing| Patrik Landeka| 23. 1. 2025.|
