@@ -58,8 +58,8 @@
 | Database                                       |    6      |          |      15    |          |          |          |    5      |
 | Class Diagram                                  |          |          |          |     13     |          |          |          |
 | State Diagram                                  |          |          |          |          |          |          |          |
-| Activity Diagram                               |          |          |          |     x     |          |          |          |
-| Component Diagram                              |          |          |          |      x    |          |          |          |
+| Activity Diagram                               |          |          |          |          |          |          |          |
+| Component Diagram                              |          |          |          |          |          |          |          |
 | Used Technologies and Tools                    |    5      |     2    |     5     |  3        |          |          |          |
 | Testing the Software Solution                  |          |          |          |          |          |          |          |
 | Deployment Diagram                             |          |          |          |          |          |          |          |
