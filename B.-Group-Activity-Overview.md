@@ -45,7 +45,7 @@
 # Work Plan
 
 # Activity Table
-| Activity                                       | Ivo Mujo | Polina Rykova|Adriano Faletar|Vjekoslav Gračaković|Marija Klenkar|Patrik Landeka|Vilim Škorić|
+| Activity                                       | Ivo Mujo | Polina Rykova|Adriano Faletar|Vjekoslav Gračaković|Marija Klenkar|Patrik Landeka|Vilim Skorić|
 |------------------------------------------------|----------|----------|----------|----------|----------|----------|----------|
 | Project Management                             |          |     10    |   1       |     3     |    1      |          |          |
 | Project Task Description                       |          |     2    |          |      3   |     1    |          |          |
