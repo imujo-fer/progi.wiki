@@ -77,7 +77,34 @@
 | Frontend development                          |     20     |     60     |     20     |          |          |          |          |
 
 # Change Overview Diagram
-- make this on the end of the project
+
+![General commits](https://github.com/user-attachments/assets/ed63afb4-b182-48ed-9f24-5ef636185772)
+
+## Ivo Mujo
+
+
+![Ivo Mujo's commits](https://github.com/user-attachments/assets/e159152b-3ec6-4440-8a3b-d18bd0dfdefa)
+
+## Adriano Faletar 
+
+![Adriano Faletar's commits](https://github.com/user-attachments/assets/c31257dd-22a7-42f3-b01d-0e6850e3ca52)
+
+## Polina Rykova
+
+![Polina Rykova's commits](https://github.com/user-attachments/assets/22739446-1e33-4bf1-8dad-876c00ff2d8b)
+
+## Patrik Landeka
+
+![Patrik Landeka's commits](https://github.com/user-attachments/assets/603738fe-942c-4c3b-b460-d135ca3e3977)
+
+## Vilim Skorić
+
+![Vilim Skorić's commits](https://github.com/user-attachments/assets/3123d639-3029-4e10-bbfa-cb0849eecd3b)
+
+## Vjekoslav Gračaković
+
+![Vjekoslav Gračaković's commits](https://github.com/user-attachments/assets/809ab820-e3d7-4ae2-835c-dd0d5a5dea9e)
+
 
 # Key Challenges and Solutions
 Throughout the project, our team encountered several key challenges that impacted both the technical and collaborative aspects of development. These challenges were addressed through problem-solving, teamwork, and continuous learning, leading to important improvements in our process.
