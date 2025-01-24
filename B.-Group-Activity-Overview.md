@@ -54,14 +54,14 @@
 | Diagram of Patterns                            |          |          |          |          |          |          |          |
 | Sequence Diagrams                              |          |          |          |     10     |         |          |          |
 | Description of Other Requirements              |          |          |          |          |      6    |          |          |
-| Architecture and System Design                 |          |          |          |          |          |     10     |     4     |
+| Architecture and System Design                 |          |          |          |          |          |     10     |     5     |
 | Database                                       |    6      |          |      15    |          |          |          |    5      |
 | Class Diagram                                  |          |          |          |     13     |          |          |          |
 | Statechart                                     |          |          |          |          |          |    5      |          |
 | Activity Diagram                               |          |          |          |          |          |     2     |          |
-| Component Diagram                              |          |          |          |          |          |          |          |
+| Component Diagram                              |          |          |          |          |          |          |      3    |
 | Used Technologies and Tools                    |    5      |     2    |     5     |  3        |          |          |          |
-| Testing the Software Solution                  |          |          |          |          |          |     15     |          |
+| Testing the Software Solution                  |          |          |          |          |          |     15     |     10     |
 | Deployment Diagram                             |          |          |          |          |          |          |          |
 | Startup Instructions                           |          |          |          |          |          |          |          |
 | Meeting Log                                    |    1      |          |          |     2     |         |          |          |
